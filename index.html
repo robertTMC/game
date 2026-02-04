@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Snake</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="page">
+      <div class="hud">
+        <div class="hud-title">Snake</div>
+        <div class="hud-score">Score: <span id="score">0</span></div>
+        <div class="hud-status" id="status">Press Space to start</div>
+      </div>
+      <div class="canvas-wrap">
+        <canvas id="game" width="480" height="480" aria-label="Snake game"></canvas>
+      </div>
+      <div class="controls" id="touch-controls" aria-hidden="true">
+        <button class="control-btn" data-dir="up">Up</button>
+        <div class="control-row">
+          <button class="control-btn" data-dir="left">Left</button>
+          <button class="control-btn" data-dir="down">Down</button>
+          <button class="control-btn" data-dir="right">Right</button>
+        </div>
+      </div>
+      <div class="help">
+        Arrows/WASD to move. Space to start/restart. F for fullscreen.
+      </div>
+    </main>
+    <script type="module" src="main.js"></script>
+  </body>
+</html>
